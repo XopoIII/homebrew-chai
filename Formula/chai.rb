@@ -8,25 +8,25 @@ class Chai < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/XopoIII/chai/releases/download/v0.12.0/chai-darwin-arm64.tar.gz"
-      sha256 "c8e5a9714f752641abf7dac9e9598bd0906754bd096da195a8f40a9544856cd5"
+      url "https://github.com/XopoIII/chai/releases/download/v0.13.1/chai-darwin-arm64.tar.gz"
+      sha256 "4598b83de92025e83b0f3c73e1feb0b774b17eed8e6252c656f1bb0ce4d85ed0"
     end
 
     on_intel do
-      url "https://github.com/XopoIII/chai/releases/download/v0.12.0/chai-darwin-x86_64.tar.gz"
-      sha256 "14795a3a3903aaad13f256554397ccd243e4aa495f936fe40e2f21ec05c1703d"
+      url "https://github.com/XopoIII/chai/releases/download/v0.13.1/chai-darwin-x86_64.tar.gz"
+      sha256 "55659973cb06ba4859d7413ed0b84d66f592b83cf497048024812f7b2bbb8bfb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/XopoIII/chai/releases/download/v0.12.0/chai-linux-arm64.tar.gz"
-      sha256 "d45bc5cf1de0263a54ce16361b3ccb9940b3d1b819730b24e2c96d06f0822835"
+      url "https://github.com/XopoIII/chai/releases/download/v0.13.1/chai-linux-arm64.tar.gz"
+      sha256 "2c418a12614154face37837413f7622c7224cb274beba10a36f655194b1abad4"
     end
 
     on_intel do
-      url "https://github.com/XopoIII/chai/releases/download/v0.12.0/chai-linux-x86_64.tar.gz"
-      sha256 "423fb18c3d05efe050a05c24467281c21a75e2a99bf3141e9c2685a52f844eff"
+      url "https://github.com/XopoIII/chai/releases/download/v0.13.1/chai-linux-x86_64.tar.gz"
+      sha256 "314bbc009e0be7f39cdaef549a95a47ae7f420f51c52cf38069a4b78af742ee9"
     end
   end
 
