@@ -4,7 +4,6 @@
 class Chai < Formula
   desc "Menu, background service and proxy for Antigravity CLI and AI websites"
   homepage "https://github.com/XopoIII/chai"
-  version "0.12.0"
   license "MIT"
 
   on_macos do
