@@ -2,7 +2,7 @@
 # frozen_string_literal: true
 
 class Chipai < Formula
-  desc "Menu, background service and proxy for Antigravity CLI and AI websites"
+  desc "Proxy and scoped DNS for AI CLIs and AI websites in a locked region"
   homepage "https://github.com/XopoIII/chipai"
   license "MIT"
 
