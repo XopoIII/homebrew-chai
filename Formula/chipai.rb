@@ -8,25 +8,25 @@ class Chipai < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/XopoIII/chipai/releases/download/v0.22.0/chipai-darwin-arm64.tar.gz"
-      sha256 "84730e9221b01eca2a54e30aa319bbbf19274a887254b94a45b2ce695d079037"
+      url "https://github.com/XopoIII/chipai/releases/download/v0.23.0/chipai-darwin-arm64.tar.gz"
+      sha256 "1b61ccb8afe997292833ff07033e7de2bdf7cd9eedd01b4ac163dc6986c596eb"
     end
 
     on_intel do
-      url "https://github.com/XopoIII/chipai/releases/download/v0.22.0/chipai-darwin-x86_64.tar.gz"
-      sha256 "105c2432416e9661b5bc59d027f0033191cd2b306ef62fde1d6b1466754e2e19"
+      url "https://github.com/XopoIII/chipai/releases/download/v0.23.0/chipai-darwin-x86_64.tar.gz"
+      sha256 "9713771b778e9d60007003b326c4d42ef7f220379d3ed927a60500803689cefd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/XopoIII/chipai/releases/download/v0.22.0/chipai-linux-arm64.tar.gz"
-      sha256 "09d44b8c9fb5259912c47f03afd0c912e1ea239cd3fa234053830072bb050d13"
+      url "https://github.com/XopoIII/chipai/releases/download/v0.23.0/chipai-linux-arm64.tar.gz"
+      sha256 "61a6c8111d875475299e4dc03410d01ffb5165fe2338eff89cd56368772bc8b5"
     end
 
     on_intel do
-      url "https://github.com/XopoIII/chipai/releases/download/v0.22.0/chipai-linux-x86_64.tar.gz"
-      sha256 "881340573f97c7c8058c7e742816c342a0ce9e5ebe20e5d6d140f7e1b625ce5f"
+      url "https://github.com/XopoIII/chipai/releases/download/v0.23.0/chipai-linux-x86_64.tar.gz"
+      sha256 "fbfd44b55443fb981cef4fc522de399b44c718ea10a245be9a901e30ea992065"
     end
   end
 
